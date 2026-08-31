@@ -7,4 +7,4 @@ Este es el taller de diagramas de clases
 
 | codigo | nombre |
 |-------|------|
-| 2220241062 || David Arredondo |
+| 2220241062 | David Arredondo |
